@@ -18,7 +18,11 @@ Open Sprout to manage the menu:
 
 Sprout doesn't need to stay open; the menu comes from a Finder extension. You can also add a **New File** toolbar button via Finder → View → Customize Toolbar….
 
-## Install
+## Download
+
+Get `Sprout-<version>.dmg` from the [latest release](https://github.com/umitkayacan/sprout/releases/latest), drag Sprout to Applications and open it once. Requires macOS 13 or later.
+
+## Build from source
 
 ```sh
 scripts/build.sh --install   # build, copy to /Applications and open
